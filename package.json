@@ -1,0 +1,17 @@
+{
+  "name": "roomline",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Roomline — Real-time full-stack chat platform built with MongoDB, Express, React, Node.js, and Socket.io.",
+  "scripts": {
+    "install:all": "npm.cmd --prefix server install && npm.cmd --prefix client install",
+    "dev:server": "npm.cmd --prefix server run dev",
+    "dev:client": "npm.cmd --prefix client run dev",
+    "build": "npm.cmd --prefix server run build && npm.cmd --prefix client run build",
+    "typecheck": "npm.cmd --prefix server run typecheck && npm.cmd --prefix client run typecheck",
+    "lint": "npm.cmd --prefix server run lint && npm.cmd --prefix client run lint",
+    "test:server": "npm.cmd --prefix server test",
+    "seed": "npm.cmd --prefix server run seed",
+    "verify:e2e": "node scripts/e2e-verify.mjs"
+  }
+}
